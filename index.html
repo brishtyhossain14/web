@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Font Link Start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Font Link Start -->
+    <!-- Font Link Start -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- Font Link End -->
+    <!-- All CSS Link Start -->
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="stylesheet" href="src/input.css" />
+    <!-- All CSS Link End -->
+
+    <title>My Website</title>
+  </head>
+  <body class="text-yellow bg-dark">
+    <div class="bg-dark py-4 relative">
+      <!-- Menu Part Start -->
+      <section class="relative">
+        <div class="container">
+          <div class="flex justify-between items-center">
+            <span
+              ><a href="index.html" class="font-nice text-[40px] text-pink-300">
+                Hello Ladies
+              </a></span
+            >
+
+            <ul
+              class="lg:flex gap-x-10 font-normal text-[18px] font-semibold menu hidden"
+            >
+              <li
+                class="relative after:content-[''] transition-all ease-in hover:text-pink-300 duration-300 after:w-0 after:absolute after:left-0 after:-bottom-2 after:h-0.5 after:bg-pink-300 text-yellow"
+              >
+                <a href="#">Home</a>
+              </li>
+              <li
+                class="relative after:content-[''] transition-all ease-in hover:text-pink-300 duration-300 after:w-0 after:absolute after:left-0 after:-bottom-2 after:h-0.5 after:bg-pink-300 text-yellow"
+              >
+                <a href="#">About</a>
+              </li>
+              <li
+                class="relative after:content-[''] transition-all ease-in hover:text-pink-300 duration-300 after:w-0 after:absolute after:left-0 after:-bottom-2 after:h-0.5 after:bg-pink-300 text-yellow"
+              >
+                <a href="#">Shop</a>
+              </li>
+              <li
+                class="relative after:content-[''] transition-all ease-in hover:text-pink-300 duration-300 after:w-0 after:absolute after:left-0 after:-bottom-2 after:h-0.5 after:bg-pink-300 text-yellow"
+              >
+                <a href="#">Contact</a>
+              </li>
+            </ul>
+            <div class="flex flex-col gap-y-2 burger lg:hidden!">
+              <span
+                class="block h-0.5 w-7.5 bg-yellow transition-all duration-300 ease-in-out"
+              ></span>
+              <span
+                class="block h-0.5 w-7.5 bg-yellow transition-all duration-300 ease-in-out"
+              ></span>
+              <span
+                class="block h-0.5 w-7.5 bg-yellow transition-all duration-300 ease-in-out"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Part End -->
+      <!-- 2nd Menu Start -->
+      <div class="container text-yellow mt-3">
+        <div class="flex gap-x-5 items-center">
+          <ul class="flex gap-x-5 items-center">
+            <li>
+              <a href="#"
+                ><i
+                  class="cart fa-solid fa-cart-shopping text-[20px] text-yellow hover:text-pink-300 transition-all duration-300 ease-linear"
+                ></i
+              ></a>
+            </li>
+            <li>
+              <a href="#"
+                ><i
+                  class="fa-solid fa-heart text-yellow text-[20px] hover:text-pink-300 transition-all duration-300 ease-linear"
+                ></i
+              ></a>
+            </li>
+          </ul>
+          <div class="flex gap-x-5">
+            <input
+              type="search"
+              class="border-2 input border-yellow rounded-2xl lg:w-175 w-50%"
+            />
+            <div
+              class="w-10 h-10 flex justify-center items-center rounded-2xl bg-pink-300 text-dark"
+            >
+              <i class="fa-solid fa-magnifying-glass text-[20px]"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2nd Menu Start -->
+
+      <!-- Cart Part Start -->
+      <div
+        class="transition z-10 duration-300 bar w-100 -translate-x-100 py-5 px-2 border-2 border-pink-300 absolute top-0 left-0 bg-dark"
+      >
+        <p class="text-end text-[30px] cursor-pointer cartRemove">
+          <i class="fa-regular fa-circle-xmark text-end text-yellow"></i>
+        </p>
+
+        <h2 class="font-normal text-[40px] text-center text-pink-300">
+          Your Cart
+        </h2>
+        <ul class="text-yellow text-[25px] font-normal cartUl">
+          
+        </ul>
+        <h2 class="text-yellow text-[30px]">Total: <span>$100</span></h2>
+      </div>
+      <!-- Cart Part End -->
+    </div>
+
+    <!-- Banner Part Start -->
+
+<section class="relative banner flex justify-between items-center text-red-800">
+<i class="fa-solid left fa-angles-left absolute z-1 left-15 text-yellow text-[30px]  cursor-pointer"></i>
+<div class="frame overflow-hidden mx-auto ">
+  <div class="slide container transition-all duration-500  relative  flex   ">
+  
+    <!-- 1st Slide -->
+          <div
+            class="w-full shrink-0 h-full object-cover bg-[url(../images/images.jpg)] bg-cover bg-center bg-no-repeat"
+          >
+            <div class="bg-overlay py-30 px-15">
+              <h1
+                class="text-4xl  text-[55px] font-bold text-white leading-20 font-nice w-187.5"
+              >
+                <span class="text-pink-300"> Reveal</span>
+                Your Beauty,Define Your
+                <span class="text-pink-300"> Elegance.</span>
+              </h1>
+              <button class="btn-shop mt-5">Shop Now</button>
+            </div>
+          </div>
+  <!-- 2nd Slide -->
+          <div
+            class="container shrink-0 w-full h-full object-cover  bg-[url(../images/pi.jpg)] bg-cover bg-center bg-no-repeat"
+          >
+            <div class="bg-overlay py-30 px-15">
+              <h1
+                class="text-4xl text-[55px] font-bold text-white leading-20 font-nice w-187.5"
+              >
+                <span class="text-pink-300"> Reveal</span>
+                Your Beauty,Define Your
+                <span class="text-pink-300"> Elegance.</span>
+              </h1>
+              <button class="btn-shop mt-5">Shop Now</button>
+            </div>
+          </div>
+  <!-- 2rd Slide -->
+          <div
+            class="container shrink-0 w-full h-full object-cover   bg-[url(../images/slide2.jpg)] bg-cover bg-center bg-no-repeat"
+          >
+            <div class="bg-overlay py-30 px-15">
+              <h1
+                class="text-4xl text-[55px] font-bold text-white leading-20 font-nice w-187.5"
+              >
+                <span class="text-pink-300"> Reveal</span>
+                Your Beauty,Define Your
+                <span class="text-pink-300"> Elegance.</span>
+              </h1>
+              <button class="btn-shop mt-5">Shop Now</button>
+            </div>
+          </div>
+
+          </div>
+  </div>
+
+
+
+<i class="fa-solid fa-angles-right right absolute right-15 text-yellow text-[30px]  cursor-pointer"></i>
+</section>
+<!-- 
+<div class="container">
+  <div class="dots flex flex-row justify-center gap-x-5 py-5 ">
+    <span class="w-3.75 h-3.75 cursor-pointer rounded-full border-2 border-yellow inline-block one "></span>
+    <span class="w-3.75 h-3.75 cursor-pointer rounded-full border-2 border-yellow inline-block two "></span>
+    <span class="w-3.75 h-3.75 cursor-pointer rounded-full border-2 border-yellow inline-block three"></span>
+  </div>
+</div> -->
+
+    <!-- Banner Part End -->
+
+<!-- Count Down Start -->
+ <div class="container font-nice count ">
+   <h2 class="font-normal text-[40px] py-5"> New Collections Are                 <span class="text-pink-300"> Comming Soon...</span>
+ </h2>
+ <div class="flex  justify-center gap-x-3.5  text-dark">
+  <div class="flex flex-col   px-8.75 justify-center bg-yellow rounded-tl-2xl rounded-br-2xl">
+    <span class="text-center text-[30px]" id="years"></span>
+    <span class="text-center text-[20px]">Years</span>
+  </div>
+  <div class="flex flex-col px-8.75 justify-center bg-yellow  rounded-tl-2xl rounded-br-2xl ">
+    <span  class="text-center  text-[30px]" id="months"></span>
+    <span class="text-center text-[20px]" >Months</span>
+  </div>
+  <div class="flex flex-col py-2.5 px-8.75 justify-center bg-yellow  rounded-tl-2xl rounded-br-2xl">
+    <span class="text-center  text-[30px]"  id="days"></span>
+    <span class="text-center text-[20px]" >Days</span>
+  </div>
+  <div class="flex flex-col py-2.5 px-8.75 justify-center bg-yellow  rounded-tl-2xl rounded-br-2xl">
+    <span class="text-center  text-[30px]"  id="hours"></span>
+    <span class="text-center text-[20px]" >Hours</span>
+  </div>
+  <div class="flex flex-col py-2.5 px-8.75 justify-center bg-yellow  rounded-tl-2xl rounded-br-2xl">
+    <span class="text-center  text-[30px]"  id="minutes"></span>
+    <span class="text-center text-[20px]" >Minutes</span>
+  </div>
+  <div class="flex flex-col py-2.5 px-8.75 justify-center bg-yellow  rounded-tl-2xl rounded-br-2xl">
+    <span class="text-center  text-[30px]"  id="seconds"></span>
+    <span class="text-center text-[20px]" >Seconds</span>
+  </div>
+ </div>
+ </div><br><br>
+<!-- Count Down Part End -->
+<!-- Shop Part Start -->
+ <div class="container">
+<span class="text-pink-300 text-[40px] font-bold border-b-4 border-pink-300">Shop Now</span>
+<div class="products font-normal mt-10 grid grid-cols-3 gap-x-10 ">
+
+
+</div>
+
+ </div>
+
+<!-- Shop Part End -->
+
+<div class="container">
+  <div class="">
+     <h2 id="type"></h2>
+     
+  </div>
+</div>
+
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
